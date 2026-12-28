@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="hdr-title hdr-desc" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+  <title id="hdr-title">Aizen-Sasuke — animated pixel pulse banner</title>
+  <desc id="hdr-desc">A pulsing crimson pixel cluster beside the flickering AIZEN-SASUKE terminal banner.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#2b1414" stroke-width="0.7"/></pattern>
+    <radialGradient id="clusterGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff2a2a" stop-opacity="0.4"/>
+      <stop offset="0.55" stop-color="#ff2a2a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="24%" cy="58%" r="75%">
+      <stop offset="0" stop-color="#ff2a2a" stop-opacity="0.1"/>
+      <stop offset="0.45" stop-color="#0f0909" stop-opacity="0"/>
+      <stop offset="1" stop-color="#050303" stop-opacity="0.65"/>
+    </radialGradient>
+    <filter id="titleGlow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .px { transform-origin: 8px 8px; animation: pxPulse 2.6s ease-in-out infinite both; }
+    .halo { transform-origin: 160px 154px; animation: haloPulse 2.8s ease-in-out infinite; }
+    .title-accent { animation: flicker 5.2s linear infinite; }
+    .dust { animation: floaty 3.8s ease-in-out infinite; }
+    @keyframes pxPulse {
+      0%, 100% { opacity: 0.22; transform: scale(0.78); }
+      42%, 58% { opacity: 1; transform: scale(1); }
+      72% { opacity: 0.78; transform: scale(0.94); }
+    }
+    @keyframes haloPulse {
+      0%, 100% { opacity: 0.36; transform: scale(0.9); }
+      50% { opacity: 0.85; transform: scale(1.08); }
+    }
+    @keyframes flicker {
+      0%, 16%, 19%, 21%, 53%, 56%, 100% { opacity: 1; }
+      17%, 20%, 54% { opacity: 0.35; }
+      70% { opacity: 0.8; }
+    }
+    @keyframes floaty {
+      0%, 100% { opacity: 0.25; transform: translateY(0); }
+      50% { opacity: 0.9; transform: translateY(-5px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .px, .halo, .title-accent, .dust { animation: none !important; }
+      .px { opacity: 1 !important; transform: none !important; }
+      .halo { opacity: 0.55 !important; transform: none !important; }
+      .title-accent { opacity: 1 !important; }
+      .dust { opacity: 0.6 !important; }
+    }
+  </style>
+
+  <rect width="1200" height="260" rx="18" fill="#0f0909"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="url(#grid)" opacity="0.42"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="url(#vignette)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="#2b1414" stroke-width="2"/>
+
+  <circle cx="34" cy="24" r="4.5" fill="#ff2a2a"/>
+  <circle cx="52" cy="24" r="4.5" fill="#7a1f1f"/>
+  <circle cx="70" cy="24" r="4.5" fill="#3d1d1d"/>
+  <text x="92" y="28" font-size="11.5" fill="#7d6161">aizen-sasuke@github: ~/profile</text>
+  <text x="1164" y="28" font-size="10.5" letter-spacing="1.5" text-anchor="end" fill="#4a3030">PUBLIC PROFILE // MAIN</text>
+  <path d="M1 47 H1199" stroke="#2b1414" stroke-width="1.2"/>
+
+  <circle class="halo" cx="160" cy="154" r="84" fill="url(#clusterGlow)"/>
+  <g transform="translate(132 86)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(152 86)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(172 86)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(112 106)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(132 106)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(152 106)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(172 106)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(192 106)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(92 126)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(112 126)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(132 126)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(152 126)"><rect class="px" width="16" height="16" rx="3" fill="#ff2a2a" style="animation-delay:0.23s"/></g>
+  <g transform="translate(172 126)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(192 126)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(212 126)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(92 146)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(112 146)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(132 146)"><rect class="px" width="16" height="16" rx="3" fill="#ff2a2a" style="animation-delay:0.23s"/></g>
+  <g transform="translate(152 146)"><rect class="px" width="16" height="16" rx="3" fill="#ffd6d6" style="animation-delay:0.00s"/></g>
+  <g transform="translate(172 146)"><rect class="px" width="16" height="16" rx="3" fill="#ff2a2a" style="animation-delay:0.23s"/></g>
+  <g transform="translate(192 146)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(212 146)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(92 166)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(112 166)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(132 166)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(152 166)"><rect class="px" width="16" height="16" rx="3" fill="#ff2a2a" style="animation-delay:0.23s"/></g>
+  <g transform="translate(172 166)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(192 166)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(212 166)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(112 186)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(132 186)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(152 186)"><rect class="px" width="16" height="16" rx="3" fill="#e02424" style="animation-delay:0.34s"/></g>
+  <g transform="translate(172 186)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(192 186)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(132 206)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <g transform="translate(152 206)"><rect class="px" width="16" height="16" rx="3" fill="#9b1c1c" style="animation-delay:0.57s"/></g>
+  <g transform="translate(172 206)"><rect class="px" width="16" height="16" rx="3" fill="#571616" style="animation-delay:0.68s"/></g>
+  <rect class="dust" x="56" y="86" width="5" height="5" rx="1" fill="#7a1f1f" style="animation-delay:-0.4s"/>
+    <rect class="dust" x="250" y="108" width="4" height="4" rx="1" fill="#ff2a2a" style="animation-delay:-1.2s"/>
+    <rect class="dust" x="48" y="200" width="4" height="4" rx="1" fill="#5c1616" style="animation-delay:-0.8s"/>
+    <rect class="dust" x="264" y="202" width="5" height="5" rx="1" fill="#a51b1b" style="animation-delay:-2.1s"/>
+    <rect class="dust" x="224" y="56" width="3" height="3" rx="1" fill="#ff6b6b" style="animation-delay:-1.6s"/>
+    <rect class="dust" x="96" y="236" width="3" height="3" rx="1" fill="#e02424" style="animation-delay:-2.6s"/>
+
+  <path d="M878 94 V226" stroke="#2b1414" stroke-width="1.2" stroke-dasharray="2 6"/>
+  <g font-size="11" fill="#7d6161">
+    <text x="898" y="104">$ whoami</text>
+    <text x="898" y="124" font-size="13" font-weight="700" fill="#ffe9e9">shorif</text>
+    <text x="898" y="150">$ pwd</text>
+    <text x="898" y="170" font-size="13" font-weight="700" fill="#ffe9e9">dhaka, bangladesh</text>
+    <text x="898" y="196">$ stack --top</text>
+    <text x="898" y="216" font-size="13" font-weight="700" fill="#ffb454">kotlin / web / experiments</text>
+  </g>
+
+  <text x="302" y="104" font-size="12" font-weight="700" letter-spacing="2.5" fill="#ff6b6b">// SHARIFUL ISLAM</text>
+  <text x="298" y="168" font-size="65" font-weight="700" letter-spacing="2" fill="#ffe9e9" filter="url(#titleGlow)">AIZEN<tspan class="title-accent" fill="#ff2a2a">-SASUKE</tspan></text>
+  <path d="M302 190 H856" stroke="#2b1414" stroke-width="1.5"/>
+  <path d="M302 190 H392" stroke="#ff2a2a" stroke-width="3"/>
+  <text x="302" y="217" font-size="11.5" letter-spacing="1.6" fill="#b79a9a"><tspan fill="#ff2a2a">&gt;</tspan> CSE UNDERGRAD // DHAKA, BANGLADESH</text>
+</svg>
