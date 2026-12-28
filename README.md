@@ -1,115 +1,81 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · aizen-sasuke</sub></p>
-<h1>Shariful Islam</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>New here lol</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Dhaka</sub></p>
-<p><a href="https://github.com/aizen-sasuke">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/217350522?u=566ead43d417d30430f714e85ab2cf6446779779&amp;v=4" width="180" alt="Shariful Islam GitHub avatar" />
-</td>
-</tr>
+<!-- Animated Header Banner -->
+<img src="./assets/header.svg" width="100%" alt="aizen-sasuke header" />
+
+<br />
+
+<!-- Animated About (git log --graph) -->
+<img src="./assets/about.svg" width="100%" alt="git log --graph" />
+
+<br />
+
+<!-- Stack Section -->
+<table>
+  <tr>
+    <td>
+      <b><span style="color:#ff2a2a">■</span> stack</b> &nbsp;<code>ls ~/stack | wc -l &nbsp;10</code>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Kotlin-140d0d?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Jetpack_Compose-140d0d?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+      <img src="https://img.shields.io/badge/JavaScript-140d0d?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/HTML5-140d0d?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-140d0d?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+      <img src="https://img.shields.io/badge/Python-140d0d?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Java-140d0d?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+      <img src="https://img.shields.io/badge/Oracle_SQL-140d0d?style=for-the-badge&logo=oracle&logoColor=F80000" alt="Oracle" />
+      <img src="https://img.shields.io/badge/C++-140d0d?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
+      <img src="https://img.shields.io/badge/Streamlit-140d0d?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+    </td>
+  </tr>
 </table>
+
+<br />
+
+<!-- Animated Stats & Languages -->
+<img src="./assets/stats.svg" width="100%" alt="Stats and languages" />
+
+<br />
+
+<!-- Contribution Streak (Auto-updating, red theme) -->
+<img src="https://streak-stats.demolab.com?user=aizen-sasuke&theme=dark&background=0F0909&border=2B1414&stroke=2B1414&ring=FF2A2A&fire=FF2A2A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF4D4D&sideLabels=CCCCCC&dates=888888&hide_border=false" width="100%" alt="GitHub Streak" />
+
+<br />
+
+<!-- Projects Grid -->
+<table>
+  <tr>
+    <th colspan="2" align="left">■ projects &nbsp;<code>gh repo list aizen-sasuke</code></th>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://aizen-sasuke.github.io/youknowball/"><b>youknowball</b></a> &nbsp;<code>Live</code><br />
+      <sub>Football goal-classification web project with custom animated shot clips.</sub><br /><br />
+      <img src="https://img.shields.io/badge/●_Web-0f0909?style=flat-square&labelColor=0f0909" />
+    </td>
+    <td width="50%">
+      <a href="https://aizen-sasuke.github.io/"><b>HAX.OS</b></a> &nbsp;<code>Live</code><br />
+      <sub>Bento-style digital OS hub with Pomodoro, scratchpad, 0.5-5 rating logger, and fit studio.</sub><br /><br />
+      <img src="https://img.shields.io/badge/●_JS/CSS-0f0909?style=flat-square&labelColor=0f0909" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/aizen-sasuke"><b>Etcha</b></a> &nbsp;<code>Android</code><br />
+      <sub>Habit-tracking app in Kotlin, Jetpack Compose, Room, and MVVM with 40 themes.</sub><br /><br />
+      <img src="https://img.shields.io/badge/●_Kotlin-0f0909?style=flat-square&labelColor=0f0909" />
+    </td>
+    <td width="50%">
+      <a href="https://github.com/aizen-sasuke"><b>CareerLink</b></a> &nbsp;<code>Web</code><br />
+      <sub>Java, JSP, JDBC, Tomcat, and Oracle DB university web application.</sub><br /><br />
+      <img src="https://img.shields.io/badge/●_Java/SQL-0f0909?style=flat-square&labelColor=0f0909" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- Animated git push Footer -->
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
+
 </div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · Kotlin · TypeScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>214 contributions · 49 active days</p></td>
-</tr>
-</table>
-
-<p><sub>New here lol</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>214</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aizen-sasuke"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Shariful Islam GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&repos=aizen-sasuke%2FS-H-E-E-R%2Caizen-sasuke%2FEtcha-GS-Web%2Caizen-sasuke%2Fcymatics-lab%2Caizen-sasuke%2Fquran-in-numbers&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&repos=aizen-sasuke%2FS-H-E-E-R%2Caizen-sasuke%2FEtcha-GS-Web%2Caizen-sasuke%2Fcymatics-lab%2Caizen-sasuke%2Fquran-in-numbers&v=recruiter-projects-1&mode=dark" width="100%" alt="Shariful Islam selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Aizen-Sasuke/S-H-E-E-R">S-H-E-E-R</a></h3>
-<p>PHOTOGRAPHY, WITHOUT THE PERFECTION.</p>
-<p><sub>Kotlin · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Aizen-Sasuke/S-H-E-E-R">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aizen-Sasuke/Etcha-GS-Web">Etcha-GS-Web</a></h3><p>WebApp for Etcha</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aizen-Sasuke/cymatics-lab">cymatics-lab</a></h3><p>Interactive Chladni plate cymatics lab - standing waves, grains, live audio</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aizen-Sasuke/quran-in-numbers">quran-in-numbers</a></h3><p>Numerical patterns in the Qur'an, as static dependency-free HTML visualisations</p><p><sub>HTML · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Shariful Islam technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>47% of public code</sub></td>
-<td width="20%" align="center"><strong>Kotlin</strong><br /><sub>23% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>20% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=aizen-sasuke&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217350522%3Fu%3D566ead43d417d30430f714e85ab2cf6446779779%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Shariful Islam contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/aizen-sasuke">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Shariful Islam · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aizen-sasuke">GitSkins</a></sub></p>
